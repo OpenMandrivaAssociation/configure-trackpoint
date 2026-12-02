@@ -1,6 +1,6 @@
 Name:		configure-trackpoint
 Version:	0.6
-Release:	7
+Release:	8
 Summary:	TrackPoint configuration tool
 URL:		https://tpctl.sourceforge.net/configure-trackpoint.html
 License:	GPL
